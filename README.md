@@ -1,69 +1,29 @@
-# Data Visualisation with Treemaps and Pivot Tables
+# Pivot Tables, Pivot Charts and Treemaps
 
-A collection of Jupyter notebooks exploring how aggregated data can be presented through hierarchical charts, pivot tables, and conventional plots.
+**Summarising multi-level sales data with pandas pivot tables and showing it as grouped bar charts and interactive Plotly treemaps.**
 
-## Projects Included
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C)
 
-### Treemap Visualisation
+![Pivot chart of IT product sales](images/pivot_chart.png)
 
-The treemap exercises use Plotly Express to represent hierarchical categories and compare their relative contributions.
+## Notebooks
 
-Notebooks:
+| Notebook | What it shows |
+|---|---|
+| `Pivot_charts.ipynb` | `pandas.pivot_table` summarising IT product sales by quarter, category and subcategory, drawn as a grouped bar chart |
+| `Treemap.ipynb` | Hierarchical treemap with `plotly.express.treemap` |
+| `Mini treemap project.ipynb` | A worked example: sales broken down by category (Electronics, Furniture, Clothing) and subcategory |
 
-- `Mini treemap project.ipynb`
-- `Treemap.ipynb`
+> Plotly treemaps are interactive and don't render on GitHub. Run the notebooks locally to explore them.
 
-### Pivot Tables and Charts
-
-The pivot-table exercise uses Pandas to aggregate data and create chart-ready summaries.
-
-Notebook:
-
-- `Pivot_charts.ipynb`
-
-## Tools
-
-- Python
-- Pandas
-- Plotly Express
-- Matplotlib
-- Jupyter Notebook
-
-## Getting Started
-
-Install dependencies:
+## Run it
 
 ```bash
 pip install -r requirements.txt
-```
-
-Launch Jupyter:
-
-```bash
 jupyter notebook
-```
-
-Open the notebook of interest and run its cells in order.
-
-## Learning Outcomes
-
-- Grouping and aggregating tabular data
-- Understanding hierarchical visualisation
-- Using pivot tables to compare categories
-- Choosing appropriate chart types for analytical questions
-
-## Repository Structure
-
-```text
-.
-├── Mini treemap project.ipynb
-├── Pivot_charts.ipynb
-├── Treemap.ipynb
-├── requirements.txt
-└── README.md
 ```
 
 ## Author
 
-Jehosaphat Brobbey Impiani  
-[GitHub](https://github.com/Slimjoey56)
+**Jehosaphat Brobbey Impiani**
+[GitHub](https://github.com/Slimjoey56) · [LinkedIn](https://www.linkedin.com/in/jehosaphat-brobbey-impiani-9797b8252/)
